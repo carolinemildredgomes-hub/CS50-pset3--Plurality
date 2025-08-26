@@ -30,4 +30,4 @@ Author: Caroline Mildred Gomes
 Course: CS50 Harvard University (edX)
 
 
-Correctly handles ties between candidates.
+
